@@ -1,0 +1,2 @@
+# kursy-walut-discord-bot
+
