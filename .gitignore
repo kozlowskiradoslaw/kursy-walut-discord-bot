@@ -1,1 +1,3 @@
 /http_api_key.env
+/tests/__pycache__/
+*.py[cod]
