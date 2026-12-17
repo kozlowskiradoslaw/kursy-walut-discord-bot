@@ -1,1 +1,5 @@
 validators.py - date_format, ogarnac rok 
+validators.py + tests - impossible dates
+all - date before 2 januray 2002
+all - 366 day limit for requests
+validators.py - add exceptions
